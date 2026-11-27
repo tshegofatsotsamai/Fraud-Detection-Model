@@ -1,3 +1,4 @@
+<img width="1919" height="899" alt="Screenshot 2026-11-27 215514" src="https://github.com/user-attachments/assets/39c4a6d8-c88a-48fd-a010-9017e0902507" />
 # Sentinel AI: Intelligent Fraud Detection & Decision Support
 
 ### PEAK TRANSFORMERS | Sol Plaatje University Data Science Club Finance & Digital Innovation Hackathon 2026
