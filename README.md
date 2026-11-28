@@ -4,6 +4,8 @@
 
 An intelligent machine learning solution for detecting suspicious financial transactions and supporting risk-based fraud investigation.
 
+Live demo of the system is included in the About section of this repository.
+
 <img width="1919" height="899" alt="Screenshot 2026-11-27 215514" src="https://github.com/user-attachments/assets/39c4a6d8-c88a-48fd-a010-9017e0902507" />
 
 ## Overview
