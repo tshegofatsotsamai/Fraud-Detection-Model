@@ -329,20 +329,6 @@ The prototype uses an illustrative average fraud value of **R25,000** to demonst
 - Feature Importance Analysis
 - Confusion Matrix Analysis
 
-## Getting Started
-
-To explore the machine learning model:
-1. Open FraudDetectionModel.ipynb in Jupyter Notebook or Google Colab
-2. Install the required libraries (pip install pandas numpy scikit-learn xgboost imbalanced-learn matplotlib seaborn jupyter)
-3. Run the notebook cells sequentially
-
-To view the Sentinel AI prototype:
-1. Open fraud_code.html in a browser
-2. No backend is required
-
-### Synthetic Data
-
-The dataset consists of simulated mobile-money transactions. Although it was calibrated to reflect real African financial behavior, performance on real banking transaction data would need to be evaluated before production deployment.
 
 ### Class Imbalance
 
@@ -355,22 +341,3 @@ Fraudulent transactions represented only 0.13% of the dataset, making fraud dete
 Developed during the **Sol Plaatje University Data Science Club Finance & Digital Innovation Hackathon 2026**.
 
 The team was responsible for the data preprocessing, feature engineering, machine learning development, evaluation and interpretation of results. AI tools were used as supporting tools for code interpretation, report refinement and documentation rather than replacing the team's analytical decision-making.
-
-## Project Deliverables
-
-This repository contains the key project artefacts:
-
-- **FraudDetectionModel.ipynb** — Machine learning workflow
-- **fraud_code.html** — Interactive Sentinel AI prototype
-- **README.md** — Project documentation
-- **Project report** — Detailed methodology, evaluation and findings
-
-## Conclusion
-
-Sentinel AI demonstrates how machine learning can be combined with risk-based decision support to address financial fraud.
-
-The final XGBoost model achieved **99.94% accuracy, 73.33% precision, 90.59% recall, 81.05% F1-score and 0.9997 ROC-AUC** on the evaluated dataset.
-
-More importantly, the project demonstrates that fraud detection should not be viewed purely as a classification problem. The model's predictions need to be translated into meaningful operational decisions that balance **fraud prevention, customer experience and analyst efficiency**.
-
-**PEAK TRANSFORMERS** therefore proposed Sentinel AI as a framework for moving from simple fraud classification toward an intelligent, risk-aware fraud operations platform.
